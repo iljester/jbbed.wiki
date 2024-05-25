@@ -2,7 +2,7 @@ Welcome to the jbbed wiki!
 
 Jbbed is a bbcode editor that can be used with jQuery. It is simple to use and for basic use requires a short implementation.
 
-### Jquery
+### Files
 ```html
 <link href="assets/icons/css/jbbicon.css" rel="stylesheet">
 <link href="jbbed.css" rel="stylesheet">
