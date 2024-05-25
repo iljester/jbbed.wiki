@@ -34,7 +34,7 @@ This is a surgical way to eliminate unwanted buttons.
 You can add new buttons to those set by default by simply adding them to existing bars or by creating a new bar.
 Bars should be created by adding the sequence number. After 1 and 2, you can add 3, then 4 etc. That is, of course, unless you have deleted the default bars and created new ones.
 
-### Example
+#### Example
 ```js
   $('#mytextarea').jbbed({
      bars: {
