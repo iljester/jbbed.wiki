@@ -5,7 +5,7 @@ Jbbed has several buttons by default:
 
 You can add or remove buttons in several ways.
 
-1) Rebuild bars
+### Rebuild bars
 
 ```js
   $('#mytextarea').jbbed({
@@ -14,14 +14,18 @@ You can add or remove buttons in several ways.
     }
   });
 ```
-In this case, the default bars will be replaced by the customized one.
+In this case, the default bars will be replaced by the customized one. Through this system you can redistribute the buttons according to your style.
 
-2) Selective remove buttons
+### Selective remove buttons
 ```js
   $('#mytextarea').jbbed({
     selectiveRemove: 'b|i|u' // or ['b', 'i', 'u']
   });
 ```
+This is a surgical way to eliminate unwanted buttons.
+
+### To remember
+To activate or deactivate a button, you will always have to add or delete it from the bars. Regardless of what you do in the other configuration areas.
 
 
 
