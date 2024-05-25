@@ -51,6 +51,7 @@ Setting keepBars to true will keep the default bars, and you can add the new but
 
 In some cases simply adding a button to the bar, however necessary, is not enough to make it functional. This is the case with selection menus, which require configuration of the select parameter, where the drop-down menu options are to be entered. The following is an example:
 
+```js
 $('#mytextarea').jbbed({
   bars: {
      1: 'b|i|u etc...',
@@ -66,6 +67,7 @@ $('#mytextarea').jbbed({
     'Red:#ff0000','Orange:#ffa500','Yellow:#ffff00','White:#ffffff']
   }
 });
+```
 
 In this example, we have two assumptions. The first is that of font size, where we do not have a "key:value" string, only the value. This happens when it is not necessary to have a key acting as a label and a value, but only a value acting as both. 
 If, on the other hand, it is necessary to have a label and a value, simply divide the key and value of each array element by the colon (:).
