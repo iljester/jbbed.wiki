@@ -3,7 +3,9 @@ Jbbed has several buttons by default:
 
 `'b', 'i', 'u', 's', 'link', 'img', 'vid', 'ol', 'ul', 'li', 'quote', 'code', 'size', 'font', 'color', 'h', 'alignleft', 'aligncenter', 'alignright', 'hr', 'spoiler', 'smileys', 'jsf', 'clear'`
 
-You can add or remove buttons in several ways. Note: `#` is placeholder for separators. So, to create groups of buttons use: 
+You can add or remove buttons in several ways. 
+
+Note: `#` is placeholder for separators. So, to create groups of buttons use: 
 `'b', 'i', 'u', 's', '#', 'link', 'img', 'vid'`
 
 ### Rebuild bars
