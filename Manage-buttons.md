@@ -21,6 +21,7 @@ Note: `#` is placeholder for separators. So, to create groups of buttons use:
 In this case, the default bars will be replaced by the customized one. Through this system you can redistribute the buttons according to your style.
 
 ### Selective remove buttons
+
 ```js
   $('#mytextarea').jbbed({
     selectiveRemove: 'b|i|u' // or ['b', 'i', 'u']
@@ -28,8 +29,52 @@ In this case, the default bars will be replaced by the customized one. Through t
 ```
 This is a surgical way to eliminate unwanted buttons.
 
-### To remember
-To activate or deactivate a button, you will always have to add or delete it from the bars. Regardless of what you do in the other configuration areas.
+### Add new buttons
+
+You can add new buttons to those set by default by simply adding them to existing bars or by creating a new bar.
+Bars should be created by adding the sequence number. After 1 and 2, you can add 3, then 4 etc. That is, of course, unless you have deleted the default bars and created new ones.
+
+### Example
+```js
+  $('#mytextarea').jbbed({
+     bars: {
+        1: 'b|i|u etc...',
+        2: 'font|size|color... etc',
+        3: 'customButton... etc.'
+     },
+     keepBars: true
+  });
+```
+Setting keepBars to true will keep the default bars, and you can add the new buttons without removing the default ones.
+
+### Drop-down menu
+
+In some cases simply adding a button to the bar, however necessary, is not enough to make it functional. This is the case with selection menus, which require configuration of the select parameter, where the drop-down menu options are to be entered. The following is an example:
+
+$('#mytextarea').jbbed({
+  bars: {
+     1: 'b|i|u etc...',
+     2: 'font|size|color... etc',
+     3: 'size|color'
+  },
+  keepBars: true,
+  select: {
+    size: ['10px', '15px', '20px', '25px', '30px' ],
+    color: ['Black:#000000', 'Grey:#808080', 'Lightgrey:#d3d3d3', 'Blue:#0000ff', 
+    'Lightblue:#add8e6', 'Green:#008000', 'Lightgreen:#90ee90', 'Purple:#800080', 
+    'Violet:#ee82ee', 'Pink:#ffc0cb','Brown:#a52a2a','Saddlebrown:#8b4513',
+    'Red:#ff0000','Orange:#ffa500','Yellow:#ffff00','White:#ffffff']
+  }
+});
+
+In this example, we have two assumptions. The first is that of font size, where we do not have a "key:value" string, only the value. This happens when it is not necessary to have a key acting as a label and a value, but only a value acting as both. 
+If, on the other hand, it is necessary to have a label and a value, simply divide the key and value of each array element by the colon (:).
+
+
+
+
+
+
 
 
 
