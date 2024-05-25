@@ -6,6 +6,7 @@ Jbbed has several buttons by default:
 You can add or remove buttons in several ways. 
 
 Note: `#` is placeholder for separators. So, to create groups of buttons use: 
+
 `'b', 'i', 'u', 's', '#', 'link', 'img', 'vid'`
 
 ### Rebuild bars
