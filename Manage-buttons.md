@@ -54,8 +54,7 @@ In some cases simply adding a button to the bar, however necessary, is not enoug
 $('#mytextarea').jbbed({
   bars: {
      1: 'b|i|u etc...',
-     2: 'font|size|color... etc',
-     3: 'size|color'
+     2: 'font|size'
   },
   keepBars: true,
   select: {
