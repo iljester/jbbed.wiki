@@ -92,8 +92,10 @@ $('#mytextarea').jbbed({
 
 Note in the example that line (hr) and image (img) buttons have been added that do not require a closing tag. In order for them not to render, they were included in the "single" parameter.
 
+### Modal buttons
 
-
+On Jbbed there are also modal buttons. Currently this option can be used for custom buttons that are drop-down menus or input fields. By default, the editor uses the input field for custom buttons. For the button to be a modal with drop-down menus, it must be implemented in the select parameter.
+Note: In the default settings, however, there are special modal buttons (smilyes and colors). You can create your own special modal button, too, by overriding the modalDialog method in the Jbbed class.
 
 
 
