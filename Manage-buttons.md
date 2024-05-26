@@ -10,6 +10,7 @@ Note: `#` is placeholder for separators. So, to create groups of buttons use:
 `'b', 'i', 'u', 's', '#', 'link', 'img', 'vid'`
 
 Remember that to handle buttons in bars, you can use arrays or inline style with the | separator. So:
+
 `['a', 'b', 'c']` or `'a|b|c'`
 
 ### Rebuild bars
