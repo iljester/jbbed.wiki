@@ -54,7 +54,7 @@ In some cases simply adding a button to the bar, however necessary, is not enoug
 $('#mytextarea').jbbed({
   bars: {
      1: 'b|i|u etc...',
-     2: 'font|size'
+     2: 'size|color'
   },
   keepBars: true,
   select: {
@@ -69,6 +69,33 @@ $('#mytextarea').jbbed({
 
 In this example, we have two assumptions. The first is that of font size, where we do not have a "key:value" string, only the value. This happens when it is not necessary to have a key acting as a label and a value, but only a value acting as both. 
 If, on the other hand, it is necessary to have a label and a value, simply divide the key and value of each array element by the colon (:).
+
+### Single Tag
+
+Some buttons must render a single tag instead of an open and close tag. Once you have added the button to the bar, in case your button is a single tag, you must also register it in the "single" parameter. This will allow the editor to understand that you do not want a closing tag.
+
+```js
+$('#mytextarea').jbbed({
+  bars: {
+     1: 'b|i|u|img|hr etc...',
+  },
+  keepBars: true,
+  single: ['hr', 'img'],
+});
+```
+
+Note in the example that line (hr) and image (img) buttons have been added that do not require a closing tag. In order for them not to render, they were included in the "single" parameter.
+
+
+
+
+
+
+
+
+
+
+    
 
 
 
