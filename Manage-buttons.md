@@ -97,6 +97,38 @@ Note in the example that line (hr) and image (img) buttons have been added that 
 On Jbbed there are also modal buttons. Currently this option can be used for custom buttons that are drop-down menus or input fields. By default, the editor uses the input field for custom buttons. For the button to be a modal with drop-down menus, it must be implemented in the select parameter.
 Note: In the default settings, however, there are special modal buttons (smilyes and colors). You can create your own special modal button, too, by overriding the modalDialog method in the Jbbed class.
 
+By default and not modifiable via parameters, some buttons are set as modals (img, link, vid, jsf and smilyes). The others can be managed via the modal parameter and modalArgs.keepDefault. The latter parameter, if set to true allows new modal buttons to be added without removing the default ones.
+
+Example of adding a new modal button to preesisent ones:
+
+```js
+$('#mytextarea').jbbed({
+  bars: {
+     1: 'b|i|u|img|hr etc...',
+     2: 'myModalButton'
+  },
+  keepBars: true,
+  modal: ['myModalButton']
+});
+```
+
+Example of overwriting the default modal buttons with those set by the user:
+
+```js
+$('#mytextarea').jbbed({
+  bars: {
+     1: 'b|i|u|img|hr etc...',
+     2: 'myModalButton'
+  },
+  keepBars: true,
+  modal: ['myModalButton'],
+  modalArgs: {keepDefault: false}
+});
+```
+
+
+
+
 
 
 
