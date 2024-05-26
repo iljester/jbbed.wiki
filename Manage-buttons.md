@@ -80,7 +80,7 @@ $('#mytextarea').jbbed({
      1: 'b|i|u|img|hr etc...',
   },
   keepBars: true,
-  single: ['hr', 'img'],
+  single: 'hr|img' // or ['hr', 'img'],
 });
 ```
 
